@@ -4,8 +4,9 @@
 
 - Informasi bisnis, layanan, wilayah, galeri, FAQ, dan testimoni: `content/site.mjs`.
 - Artikel yang dipublikasikan: tabel `articles` di Neon. `content/articles.json` adalah snapshot WordPress untuk impor awal dan fallback lokal.
-- Foto di repo: `public/assets/img/`; foto artikel terutama di `public/assets/img/artikel/`.
-- Path gambar artikel tersimpan di kolom `image`; teks alternatifnya di `image_alt` dan dipakai sebagai `imageAlt` saat render.
+- Semua 94 foto dan gambar proyek tersimpan di Alba Storage publik pada project `al-lail`; file gambar tidak lagi disimpan di `public/assets/img/`. Panduan untuk aset baru ada di [Aset gambar dan video](assets.md).
+- Path gambar artikel tetap tersimpan di kolom `image` sebagai path logis `/assets/img/artikel/...`; teks alternatifnya di `image_alt` dan dipakai sebagai `imageAlt` saat render. Helper `lib/asset-storage.mjs` mengubah path itu menjadi URL storage saat halaman dibuat, termasuk gambar di isi artikel.
+- Nama aset di storage mengikuti pola `img--` + path relatif dari folder gambar dengan pemisah direktori diganti `--`. Contoh: `/assets/img/galeri/1.webp` menjadi `https://img.adhityaalba.com/al-lail/img--galeri--1.webp`. Sumber PNG untuk favicon dan gambar Open Graph sudah dikonversi ke WebP.
 
 Pertahankan slug artikel bila URL lama sudah beredar. Periksa perubahan judul, deskripsi, alt, dan tag pada halaman daftar, detail, metadata, dan tautan terkait. Jangan menaruh identitas pasien yang terlihat dalam foto baru.
 

@@ -1,9 +1,10 @@
 import './style.css';
 import './jelajah.css';
+import { assetUrl } from '../lib/asset-storage.mjs';
 
 export const viewport = { themeColor: '#0a6cf0', width: 'device-width', initialScale: 1 };
 export const metadata = {
-  icons: { icon: '/assets/img/favicon.png', apple: '/assets/img/favicon.png' },
+  icons: { icon: assetUrl('/assets/img/favicon.webp'), apple: assetUrl('/assets/img/favicon.webp') },
 };
 
 export default function RootLayout({ children }) {

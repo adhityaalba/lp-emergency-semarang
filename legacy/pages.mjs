@@ -3,13 +3,14 @@ import { page, esc, wa, tel, ext, fmtDate, breadcrumb, ctaBand } from './layout.
 import { icon } from './icons.mjs';
 import { beatSection } from './beat.mjs';
 import { atlasSection } from './atlas.mjs';
+import { assetUrl, assetUrlsInHtml } from '../lib/asset-storage.mjs';
 
 let sizes = {};
 export const setSizes = (s) => { sizes = s; };
 
 const img = (src, alt, { lazy = true, cls = '' } = {}) => {
   const [w, h] = sizes[src] || [];
-  return `<img src="${src}" alt="${esc(alt)}"${w ? ` width="${w}" height="${h}"` : ''}${cls ? ` class="${cls}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}>`;
+  return `<img src="${assetUrl(src)}" alt="${esc(alt)}"${w ? ` width="${w}" height="${h}"` : ''}${cls ? ` class="${cls}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}>`;
 };
 
 const head = (eyebrow, title, text = '', { center = false } = {}) => `
@@ -99,7 +100,7 @@ const serviceSection = () => `
 
 const photo = (src, alt) => {
   const [w, h] = sizes[src];
-  return `<img src="${src}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy" decoding="async" draggable="false">`;
+  return `<img src="${assetUrl(src)}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy" decoding="async" draggable="false">`;
 };
 
 const gallerySection = () => `
@@ -107,7 +108,7 @@ const gallerySection = () => `
   <div class="container">
     ${head('Galeri Kami', 'Armada dan kegiatan <span>di lapangan</span>', 'Dokumentasi penjemputan di rumah sakit dan bandara, perjalanan antar pulau, hingga siaga di berbagai acara.', { center: true })}
     <ul class="gallery">
-      ${gallery.map((g, i) => `<li${i >= galleryPreview ? ' data-extra' : ''}><a href="/assets/img/galeri/${g.n}.webp" data-lightbox>${img(`/assets/img/galeri/${g.n}.webp`, g.alt)}</a></li>`).join('')}
+      ${gallery.map((g, i) => `<li${i >= galleryPreview ? ' data-extra' : ''}><a href="${assetUrl(`/assets/img/galeri/${g.n}.webp`)}" data-lightbox>${img(`/assets/img/galeri/${g.n}.webp`, g.alt)}</a></li>`).join('')}
     </ul>
     <p class="center"><button type="button" class="btn btn--outline" id="galeri-semua" aria-expanded="false" hidden><span>Lihat semua foto (${gallery.length})</span></button></p>
   </div>
@@ -123,7 +124,7 @@ const whySection = () => `
 <section class="section section--tint" id="keunggulan">
   <div class="container split split--why">
     <figure class="flyer">
-      <a href="/assets/img/flyer.webp" target="_blank" rel="noopener">${img('/assets/img/flyer.webp', `Brosur layanan transportasi ambulance AL-LAIL: antar jemput pasien dalam dan luar kota, antar jemput pasien kontrol, penyewaan alat kesehatan, home care, serta kegiatan event. Telepon dan WhatsApp ${site.phoneDisplay}.`)}</a>
+      <a href="${assetUrl('/assets/img/flyer.webp')}" target="_blank" rel="noopener">${img('/assets/img/flyer.webp', `Brosur layanan transportasi ambulance AL-LAIL: antar jemput pasien dalam dan luar kota, antar jemput pasien kontrol, penyewaan alat kesehatan, home care, serta kegiatan event. Telepon dan WhatsApp ${site.phoneDisplay}.`)}</a>
       <figcaption>Brosur layanan, ketuk untuk memperbesar</figcaption>
     </figure>
     <div>
@@ -207,7 +208,7 @@ export function homePage(articles) {
         </div>
       </div>
       <div class="hero__car">
-        <img src="/assets/img/hero-mobil.webp" srcset="/assets/img/hero-mobil-sm.webp 720w, /assets/img/hero-mobil.webp ${w}w" sizes="(max-width: 900px) 100vw, 640px" width="${w}" height="${h}" alt="Mobil ambulance AL-LAIL putih dengan lampu rotator di atap" fetchpriority="high">
+        <img src="${assetUrl('/assets/img/hero-mobil.webp')}" srcset="${assetUrl('/assets/img/hero-mobil-sm.webp')} 720w, ${assetUrl('/assets/img/hero-mobil.webp')} ${w}w" sizes="(max-width: 900px) 100vw, 640px" width="${w}" height="${h}" alt="Mobil ambulance AL-LAIL putih dengan lampu rotator di atap" fetchpriority="high">
       </div>
       <div class="hero__right">
         <p class="always">Siap <strong>24 Jam</strong></p>
@@ -347,7 +348,7 @@ export function articlePage(a, related) {
   <div class="container article-layout">
     <div>
       ${articleThumb(a, true)}
-      <div class="prose">${a.body}</div>
+      <div class="prose">${assetUrlsInHtml(a.body)}</div>
       ${a.tags.length ? `<ul class="tags" aria-label="Topik">${a.tags.map((t) => `<li><a href="/tag/${t.slug}/">${esc(t.name)}</a></li>`).join('')}</ul>` : ''}
     </div>
     <aside class="sidebar" aria-label="Pesan layanan">
@@ -378,7 +379,7 @@ export function articlePage(a, related) {
     type: 'article',
     image: a.image || undefined,
     body,
-    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: a.title, datePublished: a.date, dateModified: a.modified, image: a.image ? site.url + a.image : undefined, author: { '@type': 'Organization', name: site.fullName } }],
+    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: a.title, datePublished: a.date, dateModified: a.modified, image: a.image ? assetUrl(a.image) : undefined, author: { '@type': 'Organization', name: site.fullName } }],
   });
 }
 

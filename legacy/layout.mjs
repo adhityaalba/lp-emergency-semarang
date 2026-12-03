@@ -1,5 +1,6 @@
 import { site, services } from '../content/site.mjs';
 import { icon } from './icons.mjs';
+import { assetUrl } from '../lib/asset-storage.mjs';
 
 export const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -25,8 +26,8 @@ const business = {
   '@type': 'EmergencyService',
   name: site.fullName,
   url: `${site.url}/`,
-  logo: `${site.url}/assets/img/logo.webp`,
-  image: `${site.url}/assets/img/og.png`,
+  logo: assetUrl('/assets/img/logo.webp'),
+  image: assetUrl('/assets/img/og.webp'),
   telephone: `+${site.phone}`,
   email: site.email,
   address: { '@type': 'PostalAddress', streetAddress: 'Jl. Karang Sari 3 No. 3 RT.05 RW.03, Karangkidul', addressLocality: 'Semarang', addressRegion: 'Jawa Tengah', postalCode: '50136', addressCountry: 'ID' },
@@ -58,7 +59,7 @@ export const ctaBand = () => `
   </div>
 </section>`;
 
-export function page({ title, description, path, active, body, image = '/assets/img/og.png', type = 'website', schema = [], extra = '' }) {
+export function page({ title, description, path, active, body, image = '/assets/img/og.webp', type = 'website', schema = [], extra = '' }) {
   const canonical = site.url + path;
   const gtmHead = site.gtmId ? `<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','${site.gtmId}')</script>` : '';
   return `<!doctype html>
@@ -77,10 +78,10 @@ export function page({ title, description, path, active, body, image = '/assets/
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${site.url}${image}">
+<meta property="og:image" content="${assetUrl(image)}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/assets/img/favicon.png">
-<link rel="apple-touch-icon" href="/assets/img/favicon.png">
+<link rel="icon" type="image/webp" href="${assetUrl('/assets/img/favicon.webp')}">
+<link rel="apple-touch-icon" href="${assetUrl('/assets/img/favicon.webp')}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -95,7 +96,7 @@ ${gtmHead}
 <header class="header">
   <div class="container header__inner">
     <a class="brand" href="/">
-      <img src="/assets/img/logo.webp" alt="" width="52" height="52">
+      <img src="${assetUrl('/assets/img/logo.webp')}" alt="" width="52" height="52">
       <span><strong>AL-LAIL</strong><small>Emergency Response</small></span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
@@ -118,7 +119,7 @@ ${body}
   <div class="container footer__grid">
     <div>
       <a class="brand brand--light" href="/">
-        <img src="/assets/img/logo.webp" alt="" width="56" height="56" loading="lazy">
+        <img src="${assetUrl('/assets/img/logo.webp')}" alt="" width="56" height="56" loading="lazy">
         <span><strong>AL-LAIL</strong><small>Emergency Response</small></span>
       </a>
       <p>Penyedia layanan ambulance yang berlokasi di Semarang, Jawa Tengah. Kami siap melayani berbagai kebutuhan masyarakat dalam hal transportasi medis.</p>

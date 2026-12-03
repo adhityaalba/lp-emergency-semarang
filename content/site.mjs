@@ -53,7 +53,7 @@ export const coverage = [
 // Titik keberangkatan di peta "Melayani Seluruh Wilayah".
 export const origin = { name: 'Semarang', lat: -6.98, lon: 110.42 };
 
-// Tiga jalur di peta. `img` = nama file foto di public/assets/img/rute/.
+// Tiga jalur di peta. `img` = nama file foto rute di Alba Storage.
 // `cities` = contoh tujuan yang bisa dipilih pengunjung (tambah/hapus sesuai layanan nyata).
 // `message`: teks WhatsApp; {kota} diganti nama kota yang dipilih.
 export const routes = [
@@ -93,7 +93,7 @@ export const about = {
     'Ambulance AL-LAIL Emergency Response berawal dari dunia relawan yang kami jalani selama kurang lebih 3–4 tahun. Tidak lama kemudian wabah Covid-19 merebak hampir merata di seluruh Indonesia, bahkan dunia.',
     'Seiring berjalannya waktu, makin banyak orang yang terkena penyakit tersebut dan perlu diperiksa lebih lanjut di rumah sakit. Karena banyaknya yang sakit, armada ambulance untuk membawa mereka ke rumah sakit mulai sulit didapat. Dari situlah hati kami terpanggil untuk mewujudkan sebuah ambulance.',
   ],
-  // Babak cerita di beranda. Foto: public/assets/img/cerita/1-3.webp dan siaga.webp (tanpa latar).
+  // Babak cerita di beranda. Foto: cerita/1-3.webp dan siaga.webp di Alba Storage.
   // Babak terakhir otomatis memakai teks `commitment` di bawah.
   chapters: [
     { word: 'Relawan', tag: '3–4 tahun sebagai relawan', title: 'Berawal dari relawan', alt: 'Penumpang berkursi roda dan pendampingnya di samping ambulance di bandara',

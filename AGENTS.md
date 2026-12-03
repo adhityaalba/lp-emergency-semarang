@@ -2,7 +2,7 @@
 
 1. Baca `context/README.md` sebelum mengerjakan tugas, lalu buka dokumen context yang relevan. Folder `context/` adalah dokumentasi bersama yang harus ikut disimpan di repo.
 2. Jika implementasi berubah, perbarui dokumen context terkait dalam pekerjaan yang sama. Cocokkan fakta teknis dengan kode yang ada; jangan menebak dari framework versi lain.
-3. Jangan menaruh URL database, token, kata sandi, atau isi `.env.local` dalam context maupun file instruksi agen.
+3. Jangan menaruh URL database, kata sandi, atau isi `.env.local` dalam context maupun file instruksi agen. Pengecualian atas permintaan pemilik proyek: API key Alba Storage untuk project `al-lail` dicatat di `context/assets.md`; jangan gandakan nilainya di file lain.
 
 ## Persetujuan untuk aktivitas Git
 
