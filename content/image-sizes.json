@@ -1,0 +1,378 @@
+{
+ "/assets/img/logo.webp": [
+  192,
+  192
+ ],
+ "/assets/img/favicon.png": [
+  180,
+  180
+ ],
+ "/assets/img/tentang.webp": [
+  632,
+  845
+ ],
+ "/assets/img/flyer.webp": [
+  900,
+  1073
+ ],
+ "/assets/img/og.png": [
+  1200,
+  900
+ ],
+ "/assets/img/layanan/kontrol.webp": [
+  720,
+  963
+ ],
+ "/assets/img/layanan/igd.webp": [
+  720,
+  962
+ ],
+ "/assets/img/layanan/mobil-jenazah.webp": [
+  720,
+  962
+ ],
+ "/assets/img/layanan/antar-jenazah.webp": [
+  720,
+  900
+ ],
+ "/assets/img/layanan/alkes.webp": [
+  720,
+  1079
+ ],
+ "/assets/img/layanan/event.webp": [
+  720,
+  480
+ ],
+ "/assets/img/galeri/1.webp": [
+  766,
+  1024
+ ],
+ "/assets/img/galeri/2.webp": [
+  766,
+  1024
+ ],
+ "/assets/img/galeri/3.webp": [
+  768,
+  1024
+ ],
+ "/assets/img/galeri/4.webp": [
+  589,
+  823
+ ],
+ "/assets/img/galeri/5.webp": [
+  585,
+  790
+ ],
+ "/assets/img/galeri/6.webp": [
+  583,
+  784
+ ],
+ "/assets/img/galeri/7.webp": [
+  576,
+  1024
+ ],
+ "/assets/img/galeri/8.webp": [
+  900,
+  1203
+ ],
+ "/assets/img/artikel/2026-10-ambulance-jenazah-semarang03-768x429.webp": [
+  768,
+  429
+ ],
+ "/assets/img/artikel/2026-10-sewa-ambulance-semarang02-768x429.webp": [
+  768,
+  429
+ ],
+ "/assets/img/artikel/2026-10-ambulance-24-jam-semarang01-768x429.webp": [
+  768,
+  429
+ ],
+ "/assets/img/artikel/2026-04-sewa-alat-kesehatan-home-care-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2026-04-sewa-alat-kesehatan-terdekat-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2026-04-layanan-alat-medis-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2026-04-sewa-alat-kesehatan-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-jasa-sewa-ambulance-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-sewa-ambulance-murah-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-sewa-ambulance-jenazah-1-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-ambulance-jenazah-semarang-1-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-sewa-ambulance-jenazah-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-ambulance-jenazah-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-11-sewa-mobil-ambulance-jenazah-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-08-10-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-08-9-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-08-8-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-07-10-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-07-9-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-06-10-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-06-9-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-05-sewa-ambulance-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-05-12-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-05-11-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-05-10-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-05-9-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-sewa-ambulance-24-jam-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-sewa-ambulance-jenazah-24-jam-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-ambulans-sekitar-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-layanan-ambulance-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-mobil-evakuasi-darurat-ambulance-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-peran-ambulance-dalam-penanganan-pasien-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-04-mobil-darurat-ambulance-semarang-1024x576.webp": [
+  1000,
+  563
+ ],
+ "/assets/img/artikel/2025-04-jasa-ambulance-terpercaya-di-semarang-768x432.webp": [
+  768,
+  432
+ ],
+ "/assets/img/artikel/2025-02-6b1835da-23ef-43b0-9aa4-912d94f974d5-768x555.webp": [
+  768,
+  555
+ ],
+ "/assets/img/artikel/2025-02-pasien-1-768x1026.webp": [
+  768,
+  1026
+ ],
+ "/assets/img/artikel/2025-02-foto2.webp": [
+  585,
+  790
+ ],
+ "/assets/img/artikel/2025-02-bandara-1-768x1027.webp": [
+  768,
+  1027
+ ],
+ "/assets/img/artikel/2025-02-mobil.webp": [
+  583,
+  784
+ ],
+ "/assets/img/artikel/2025-02-25a0cb79-b3ab-4ee0-b8b9-02d662f5ae51.webp": [
+  632,
+  845
+ ],
+ "/assets/img/artikel/2025-02-cropped-logo-removebg-preview.webp": [
+  512,
+  512
+ ],
+ "/assets/img/artikel/2025-02-emergenc-1-768x527.webp": [
+  768,
+  527
+ ],
+ "/assets/img/artikel/2025-02-djpxxo-142-768x960.webp": [
+  768,
+  960
+ ],
+ "/assets/img/artikel/2025-02-99044833-b3f7-420a-8e49-62c2a3cb4007.webp": [
+  632,
+  848
+ ],
+ "/assets/img/artikel/2025-02-img-20241122-wa0015-768x1366.webp": [
+  768,
+  1366
+ ],
+ "/assets/img/artikel/2025-02-img20240423153242-768x1026.webp": [
+  768,
+  1026
+ ],
+ "/assets/img/artikel/2025-02-img20230130160830-768x1026.webp": [
+  768,
+  1026
+ ],
+ "/assets/img/artikel/2025-02-img20240415083235-768x1026.webp": [
+  768,
+  1026
+ ],
+ "/assets/img/artikel/2025-02-event2.webp": [
+  589,
+  823
+ ],
+ "/assets/img/artikel/2025-02-informasi-e1739517850264-768x915.webp": [
+  768,
+  915
+ ],
+ "/assets/img/artikel/2025-02-4-768x576.webp": [
+  768,
+  576
+ ],
+ "/assets/img/artikel/2025-02-2-768x576.webp": [
+  768,
+  576
+ ],
+ "/assets/img/artikel/2025-02-1-768x576.webp": [
+  768,
+  576
+ ],
+ "/assets/img/artikel/2025-02-5-768x576.webp": [
+  768,
+  576
+ ],
+ "/assets/img/galeri/9.webp": [
+  1000,
+  1337
+ ],
+ "/assets/img/galeri/10.webp": [
+  1000,
+  1778
+ ],
+ "/assets/img/galeri/11.webp": [
+  1000,
+  1334
+ ],
+ "/assets/img/galeri/12.webp": [
+  1000,
+  1337
+ ],
+ "/assets/img/galeri/13.webp": [
+  1000,
+  1333
+ ],
+ "/assets/img/galeri/14.webp": [
+  1000,
+  1337
+ ],
+ "/assets/img/galeri/15.webp": [
+  1000,
+  1337
+ ],
+ "/assets/img/galeri/16.webp": [
+  900,
+  1125
+ ],
+ "/assets/img/armada/hyundai-igd.webp": [
+  800,
+  600
+ ],
+ "/assets/img/armada/hyundai-malam.webp": [
+  800,
+  600
+ ],
+ "/assets/img/armada/nissan-bandara.webp": [
+  800,
+  600
+ ],
+ "/assets/img/armada/nissan-event.webp": [
+  800,
+  600
+ ],
+ "/assets/img/rute/darat.webp": [
+  1440,
+  1200
+ ],
+ "/assets/img/rute/pulau.webp": [
+  1440,
+  1200
+ ],
+ "/assets/img/rute/bandara.webp": [
+  766,
+  638
+ ],
+ "/assets/img/hero-mobil.webp": [
+  1400,
+  889
+ ],
+ "/assets/img/hero-mobil-sm.webp": [
+  720,
+  457
+ ],
+ "/assets/img/cerita/1.webp": [
+  1000,
+  1250
+ ],
+ "/assets/img/cerita/2.webp": [
+  1000,
+  1250
+ ],
+ "/assets/img/cerita/3.webp": [
+  1000,
+  1250
+ ],
+ "/assets/img/cerita/siaga.webp": [
+  1200,
+  835
+ ]
+}

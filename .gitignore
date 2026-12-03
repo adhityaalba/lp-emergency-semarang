@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.vercel/
+out/
+graphify-out/
+.DS_Store
+._*
+*.log
+.env*
+!.env.example
