@@ -2,6 +2,10 @@
 
 Website Next.js untuk layanan Ambulance AL-LAIL di Semarang. Konten dan tampilan berasal dari folder `Ambulance Al-Lail`; rute lama dipertahankan. Halaman artikel membaca data dari Neon saat runtime.
 
+## Context proyek untuk agen coding
+
+Mulai dari [`context/README.md`](context/README.md) untuk peta dokumentasi produk, arsitektur, konten, desain, data, dan alur kerja. Petunjuk untuk Codex dan agen yang mendukung format umum ada di [`AGENTS.md`](AGENTS.md); Claude, Gemini, Copilot, Cursor, Windsurf, Cline, dan Roo memiliki file masuk masing-masing yang mengarah ke context yang sama. Folder `context/` sengaja tidak diabaikan Git.
+
 ## Menjalankan lokal
 
 Butuh Node.js 20.9 atau lebih baru.

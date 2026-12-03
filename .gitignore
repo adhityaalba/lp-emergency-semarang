@@ -8,3 +8,7 @@ graphify-out/
 *.log
 .env*
 !.env.example
+
+# Dokumentasi bersama untuk agen coding harus dapat dilacak Git.
+!context/
+!context/**/*.md

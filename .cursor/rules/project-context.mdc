@@ -1,0 +1,6 @@
+---
+description: Shared project context and workflow for Ambulance AL-LAIL
+alwaysApply: true
+---
+
+Read `AGENTS.md` and `context/README.md` before working. Open the relevant document in `context/` for the task. Follow the Git approval rule and Next.js documentation requirement in `AGENTS.md`. Keep durable project context in `context/`.
