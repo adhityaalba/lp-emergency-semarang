@@ -1,4 +1,4 @@
-import { site, home, services, about, why, fleet, gallery, galleryPreview, faq, testimonials } from '../content/site.mjs';
+import { site, home, services, about, why, gallery, galleryPreview, faq, testimonials } from '../content/site.mjs';
 import { page, esc, wa, tel, ext, fmtDate, breadcrumb, ctaBand } from './layout.mjs';
 import { icon } from './icons.mjs';
 import { beatSection } from './beat.mjs';
@@ -26,9 +26,15 @@ const headRow = (eyebrow, title, href, label) => `
   <a class="link-more" href="${href}">${label} ${icon('arrow')}</a>
 </div>`;
 
+// Bingkai yang sama dipakai oleh thumbnail kartu dan gambar utama artikel.
+const articleThumb = (article, cover = false) => article.image ? `
+<div class="article-thumb ${cover ? 'article-cover' : 'post-card__media'}">
+  ${img(article.image, article.imageAlt, { lazy: !cover })}
+</div>` : '';
+
 const card = (a, level = 'h3') => `
 <article class="post-card" data-search="${esc(`${a.title} ${a.tags.map((t) => t.name).join(' ')}`.toLowerCase())}">
-  ${a.image ? `<div class="post-card__media">${img(a.image, a.imageAlt)}</div>` : ''}
+  ${articleThumb(a)}
   <div class="post-card__body">
     <p class="meta"><time datetime="${a.date}">${fmtDate(a.date)}</time></p>
     <${level}><a href="/${a.slug}/">${esc(a.title)}</a></${level}>
@@ -95,24 +101,6 @@ const photo = (src, alt) => {
   const [w, h] = sizes[src];
   return `<img src="${src}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy" decoding="async" draggable="false">`;
 };
-
-const fleetSection = () => `
-<section class="section" id="armada">
-  <div class="container">
-    ${headRow('Armada Kami', 'Armada siap <span>berangkat</span>', '/#galeri', 'Lihat galeri')}
-    <ul class="grid grid--4">
-      ${fleet.map((f) => `
-      <li class="unit">
-        ${img(`/assets/img/armada/${f.img}.webp`, f.alt)}
-        <div class="unit__body">
-          <h3>${esc(f.name)}</h3>
-          <p>${esc(f.use)}</p>
-          <a class="btn btn--outline btn--sm" href="${wa(`Ambulance (${f.name})`)}" ${ext}><span>Tanya armada</span>${icon('arrow')}</a>
-        </div>
-      </li>`).join('')}
-    </ul>
-  </div>
-</section>`;
 
 const gallerySection = () => `
 <section class="section" id="galeri">
@@ -233,7 +221,6 @@ export function homePage(articles) {
 ${quickBooking()}
 ${serviceSection()}
 ${beatSection(photo)}
-${fleetSection()}
 ${atlasSection(photo)}
 ${whySection()}
 ${gallerySection()}
@@ -280,7 +267,6 @@ ${pageHero('Tentang Kami', 'AL-LAIL Emergency Response, layanan ambulance di Sem
   </div>
 </section>
 ${whySection()}
-${fleetSection()}
 ${gallerySection()}
 ${testimonialSection(true)}
 ${ctaBand()}`;
@@ -360,7 +346,7 @@ export function articlePage(a, related) {
   </header>
   <div class="container article-layout">
     <div>
-      ${a.image ? `<div class="article-cover">${img(a.image, a.imageAlt, { lazy: false })}</div>` : ''}
+      ${articleThumb(a, true)}
       <div class="prose">${a.body}</div>
       ${a.tags.length ? `<ul class="tags" aria-label="Topik">${a.tags.map((t) => `<li><a href="/tag/${t.slug}/">${esc(t.name)}</a></li>`).join('')}</ul>` : ''}
     </div>

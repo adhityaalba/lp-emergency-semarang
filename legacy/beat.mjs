@@ -75,7 +75,7 @@ export const beatSection = (photo) => {
     <div class="beat__bar">
       <ol class="beat__stops" aria-label="Babak cerita">${about.chapters.map((c) => `<li><button type="button">${esc(c.word)}</button></li>`).join('')}</ol>
       <span class="beat__meter" aria-hidden="true"><span></span></span>
-      <a class="beat__skip" href="#armada">Lewati cerita ${icon('down')}</a>
+      <a class="beat__skip" href="#wilayah">Lewati cerita ${icon('down')}</a>
     </div>
   </div>
 </section>`;

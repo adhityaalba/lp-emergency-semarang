@@ -15,7 +15,6 @@ const NAV = [
   ['/', 'Beranda', 'home'],
   ['/#layanan', 'Layanan', 'layanan'],
   ['/about-us/', 'Tentang', 'about'],
-  ['/#armada', 'Armada', 'armada'],
   ['/#galeri', 'Galeri', 'galeri'],
   ['/news/', 'Artikel', 'news'],
   ['/contact/', 'Kontak', 'contact'],
@@ -92,17 +91,6 @@ ${gtmHead}
 </head>
 <body>
 <a class="skip-link" href="#konten">Lewati ke konten</a>
-
-<div class="topbar">
-  <div class="container topbar__inner">
-    <p><span class="pulse" aria-hidden="true"></span>Siaga 24 Jam · Semarang, Jawa Tengah</p>
-    <div class="topbar__links">
-      <a href="mailto:${site.email}">${icon('mail')}${site.email}</a>
-      <a href="${site.instagram.url}" ${ext}>${icon('instagram')}${site.instagram.handle}</a>
-      <a href="${site.tiktok.url}" ${ext}>${icon('tiktok')}${site.tiktok.handle}</a>
-    </div>
-  </div>
-</div>
 
 <header class="header">
   <div class="container header__inner">

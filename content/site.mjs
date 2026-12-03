@@ -118,14 +118,6 @@ export const why = {
   ],
 };
 
-// Armada yang tampil di bagian "Armada Kami".
-export const fleet = [
-  { img: 'hyundai-igd', name: 'Hyundai H-1', use: 'Siaga di Instalasi Gawat Darurat', alt: 'Ambulance Hyundai AL-LAIL di jalur Instalasi Gawat Darurat' },
-  { img: 'hyundai-malam', name: 'Hyundai H-1', use: 'Penjemputan siang & malam', alt: 'Ambulance Hyundai AL-LAIL di area IGD pada malam hari dengan lampu menyala' },
-  { img: 'nissan-bandara', name: 'Nissan Evalia', use: 'Penjemputan di bandara', alt: 'Ambulance Nissan AL-LAIL di apron bandara' },
-  { img: 'nissan-event', name: 'Nissan Evalia', use: 'Siaga acara & event', alt: 'Ambulance Nissan AL-LAIL siaga di depan panggung acara' },
-];
-
 // Urutan di sini = urutan tampil. `galleryPreview` foto pertama terlihat langsung,
 // sisanya muncul setelah tombol "Lihat semua foto" ditekan.
 export const galleryPreview = 8;
