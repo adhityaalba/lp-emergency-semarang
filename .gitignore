@@ -4,7 +4,6 @@ node_modules/
 out/
 graphify-out/
 .DS_Store
-._*
 *.log
 .env*
 !.env.example
@@ -12,3 +11,4 @@ graphify-out/
 # Dokumentasi bersama untuk agen coding harus dapat dilacak Git.
 !context/
 !context/**/*.md
+._*
