@@ -25,3 +25,7 @@ Markup kartu dan gambar utama menggunakan helper `articleThumb` di `legacy/pages
 | File gambar baru | Ideal 1200 × 675 px atau lebih besar, komposisi utama di tengah |
 
 Sisakan sekitar 10% ruang aman pada tepi gambar. Pilih foto ambulance, tim, perlengkapan, atau lokasi layanan yang jelas. Hindari teks panjang yang tertanam dalam foto; beberapa gambar warisan WordPress sudah memiliki teks, jadi jangan menambah lapisan teks baru di CSS tanpa meninjau gambar yang ada. Isi alt dengan deskripsi gambar, bukan pengulangan judul artikel.
+
+## Banner layanan 24 jam
+
+Bagian “Kenapa Memilih Kami?” menggunakan `img--banner-24-jam.webp` di Alba Storage project `al-lail`, berukuran 1024 × 1536 piksel. Path logis `/assets/img/banner-24-jam.webp` digunakan untuk gambar dan tautan pembesaran di `legacy/pages.mjs`; dimensi dicatat di `content/image-sizes.json`.

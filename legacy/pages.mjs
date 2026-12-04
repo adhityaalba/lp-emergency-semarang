@@ -124,7 +124,7 @@ const whySection = () => `
 <section class="section section--tint" id="keunggulan">
   <div class="container split split--why">
     <figure class="flyer">
-      <a href="${assetUrl('/assets/img/flyer.webp')}" target="_blank" rel="noopener">${img('/assets/img/flyer.webp', `Brosur layanan transportasi ambulance AL-LAIL: antar jemput pasien dalam dan luar kota, antar jemput pasien kontrol, penyewaan alat kesehatan, home care, serta kegiatan event. Telepon dan WhatsApp ${site.phoneDisplay}.`)}</a>
+      <a href="${assetUrl('/assets/img/banner-24-jam.webp')}" target="_blank" rel="noopener">${img('/assets/img/banner-24-jam.webp', `Banner layanan darurat ambulance AL-LAIL 24 jam: ambulance medis, ambulance jenazah, pasien kontrol, standby event, home care, dan sewa alat kesehatan. Telepon dan WhatsApp ${site.phoneDisplay}.`)}</a>
       <figcaption>Brosur layanan, ketuk untuk memperbesar</figcaption>
     </figure>
     <div>
